@@ -1,0 +1,24 @@
+name = "mlkem"
+version = "0.1.0"
+defaultTargets = ["MLKEM", "mlkem"]
+testDriver = "tests"
+
+[[lean_lib]]
+name = "MLKEM"
+
+[[lean_lib]]
+name = "Tests"
+
+[[lean_exe]]
+name = "mlkem"
+root = "Main"
+
+[[lean_exe]]
+name = "tests"
+root = "Tests.Main"
+
+# Downloads the NIST ACVP test vectors (`make gen_acvp_vectors`).
+[[lean_exe]]
+name = "fetch_acvp"
+srcDir = "scripts"
+root = "FetchACVP"
